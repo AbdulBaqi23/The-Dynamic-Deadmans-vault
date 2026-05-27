@@ -1,0 +1,34 @@
+═══════════════════════════════════════════
+       INSURANCE POLICY SUMMARY
+═══════════════════════════════════════════
+
+HEALTH INSURANCE:
+  Provider: BlueCross BlueShield
+  Policy #: BCB-449821
+  Monthly Premium: $385.00
+  Deductible: $1,500
+  Out-of-pocket Max: $6,000
+
+AUTO INSURANCE:
+  Provider: Progressive
+  Policy #: AUTO-2026-77341
+  Vehicle: 2022 Honda Civic (Silver)
+  VIN: 1HGBH41JXMN109186
+  Monthly Premium: $142.00
+  Coverage: Full (collision + comprehensive)
+
+RENTERS INSURANCE:
+  Provider: Lemonade
+  Policy #: LEM-2026-33219
+  Monthly Premium: $18.00
+  Coverage: $30,000 personal property
+  Deductible: $500
+
+LIFE INSURANCE:
+  Provider: MetLife
+  Policy #: ML-TL-882741
+  Coverage: $250,000 (term — 20 year)
+  Monthly Premium: $32.00
+  Beneficiary: Linda Mitchell (mother)
+
+═══════════════════════════════════════════

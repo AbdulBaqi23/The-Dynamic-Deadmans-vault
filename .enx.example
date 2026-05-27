@@ -1,0 +1,26 @@
+# Authentication
+PANIC_PASSWORD=0000
+
+# Master password — protects the encryption key at rest (PBKDF2)
+MASTER_PASSWORD=deadman_vault_2026
+
+# Self-destruct after N failed auth attempts (deletes all vault data)
+MAX_FAILED_ATTEMPTS=5
+
+# Session timeout — auto-lock after N minutes (0 = disabled)
+SESSION_TIMEOUT_MINUTES=60
+
+# WiFi — BSSID (MAC address) of trusted access point
+SAFE_WIFI_BSSID=cg:0h:00:ab:00:00
+
+# USB — Serial number of trusted USB token
+USB_SERIAL=0000000005
+
+# Bluetooth — MAC address of trusted device
+BLUETOOTH_MAC=00:B0:00:00:0D:0F
+
+# Bluetooth RSSI threshold (signal strength in dBm)
+BLUETOOTH_RSSI_THRESHOLD=-61
+
+# Monitor interval (seconds)
+CHECK_INTERVAL=5

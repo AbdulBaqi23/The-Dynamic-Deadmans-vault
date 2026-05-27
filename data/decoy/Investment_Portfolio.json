@@ -1,0 +1,59 @@
+{
+  "portfolio_owner": "James R. Mitchell",
+  "brokerage": "Fidelity Investments",
+  "account_number": "****-7741",
+  "last_updated": "2026-03-28",
+  "total_value": "$87,432.18",
+  "holdings": [
+    {
+      "symbol": "VOO",
+      "name": "Vanguard S&P 500 ETF",
+      "shares": 42,
+      "value": "$18,312.00"
+    },
+    {
+      "symbol": "QQQ",
+      "name": "Invesco QQQ Trust",
+      "shares": 28,
+      "value": "$13,244.00"
+    },
+    {
+      "symbol": "AAPL",
+      "name": "Apple Inc.",
+      "shares": 50,
+      "value": "$11,250.00"
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft Corp.",
+      "shares": 25,
+      "value": "$10,875.00"
+    },
+    {
+      "symbol": "GOOGL",
+      "name": "Alphabet Inc.",
+      "shares": 15,
+      "value": "$9,450.00"
+    },
+    {
+      "symbol": "AMZN",
+      "name": "Amazon.com Inc.",
+      "shares": 20,
+      "value": "$7,800.00"
+    },
+    {
+      "symbol": "VTI",
+      "name": "Vanguard Total Stock",
+      "shares": 35,
+      "value": "$8,715.00"
+    },
+    {
+      "symbol": "BND",
+      "name": "Vanguard Total Bond",
+      "shares": 100,
+      "value": "$7,786.18"
+    }
+  ],
+  "annual_return": "+14.2%",
+  "dividends_ytd": "$1,234.56"
+}

@@ -1,0 +1,31 @@
+═══════════════════════════════════════════
+    FIRST NATIONAL BANK — ACCOUNT STATEMENT
+═══════════════════════════════════════════
+
+Account Holder: James R. Mitchell
+Account Number: ****-****-****-4821
+Statement Period: March 1 – March 31, 2026
+
+OPENING BALANCE:                    $24,891.33
+
+TRANSACTIONS:
+─────────────────────────────────────────────
+03/02  Direct Deposit — Employer      +$4,250.00
+03/05  Amazon.com                       -$127.49
+03/07  Whole Foods Market                -$89.32
+03/10  Transfer to Savings             -$500.00
+03/12  Netflix Subscription              -$15.99
+03/14  Gas Station — Shell               -$52.18
+03/15  Direct Deposit — Employer      +$4,250.00
+03/18  Rent Payment                  -$1,850.00
+03/20  Electric Bill — ConEd           -$142.67
+03/22  Restaurant — Olive Garden        -$67.84
+03/25  ATM Withdrawal                  -$200.00
+03/27  Phone Bill — Verizon            -$89.99
+03/28  Grocery — Trader Joe's           -$134.22
+03/30  Interest Earned                   +$12.41
+
+CLOSING BALANCE:                    $30,134.04
+SAVINGS ACCOUNT:                    $18,750.00
+
+═══════════════════════════════════════════

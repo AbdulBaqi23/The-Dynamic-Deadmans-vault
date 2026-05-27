@@ -1,0 +1,31 @@
+═══════════════════════════════════════════
+         TAX RETURN SUMMARY — 2025
+═══════════════════════════════════════════
+
+Name: James R. Mitchell
+SSN: ***-**-4821
+Filing Status: Single
+
+INCOME:
+  W-2 Wages:                       $102,000.00
+  Freelance Income (1099):           $8,400.00
+  Investment Dividends:              $1,234.56
+  Interest Income:                     $312.89
+  ─────────────────────────────────────────
+  Total Gross Income:              $111,947.45
+
+DEDUCTIONS:
+  Standard Deduction:              -$13,850.00
+  Student Loan Interest:            -$2,500.00
+  HSA Contribution:                 -$3,650.00
+  ─────────────────────────────────────────
+  Taxable Income:                   $91,947.45
+
+TAX OWED:                          $15,831.00
+TAX WITHHELD:                      $17,200.00
+  ─────────────────────────────────────────
+  REFUND DUE:                       $1,369.00
+
+Filed: April 12, 2026
+Preparer: H&R Block — Ref #TX-2026-88421
+═══════════════════════════════════════════

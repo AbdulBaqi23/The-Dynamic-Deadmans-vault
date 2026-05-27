@@ -1,0 +1,7 @@
+cryptography
+psutil
+bleak
+pyqt5
+python-dotenv
+pyotp
+qrcode[pil]

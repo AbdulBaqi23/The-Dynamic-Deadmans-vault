@@ -1,0 +1,33 @@
+═══════════════════════════════════════════
+       MEDICAL RECORDS — CONFIDENTIAL
+═══════════════════════════════════════════
+
+Patient: James R. Mitchell
+DOB: 06/15/1992
+Blood Type: O+
+Insurance: BlueCross BlueShield — ID: BCB-449821
+
+PRIMARY PHYSICIAN: Dr. Sarah Chen
+  Phone: (555) 234-8901
+
+MEDICATIONS:
+  - Lisinopril 10mg (daily) — blood pressure
+  - Vitamin D3 2000 IU (daily)
+
+ALLERGIES:
+  - Penicillin (moderate — rash)
+  - Shellfish (mild)
+
+RECENT VISITS:
+  02/14/2026 — Annual physical (normal)
+  11/03/2025 — Flu shot
+  08/22/2025 — Sprained ankle (resolved)
+
+LAB RESULTS (02/14/2026):
+  Cholesterol: 195 mg/dL (borderline)
+  Blood Sugar: 92 mg/dL (normal)
+  Blood Pressure: 128/82 (slightly elevated)
+
+EMERGENCY CONTACT:
+  Linda Mitchell (mother) — (555) 876-4321
+═══════════════════════════════════════════
